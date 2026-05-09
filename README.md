@@ -25,10 +25,3 @@ Para replicar este ambiente, é necessário possuir:
 2. Uma conta e um workspace ativo no Databricks.
 3. Um Token de Acesso Pessoal (PAT) gerado no painel do Databricks.
 
-### Configuração de Autenticação (Atenção às Credenciais)
-**Aviso:** Nunca exponha suas credenciais no código-fonte. Exporte as variáveis de ambiente no seu terminal com as informações do seu workspace antes de aplicar o Terraform.
-
-Para sistemas Linux/Mac:
-```bash
-export DATABRICKS_HOST="https://<SUA_URL_DO_WORKSPACE_AQUI>"
-export DATABRICKS_TOKEN="<SEU_TOKEN_PESSOAL_AQUI>"
